@@ -2394,18 +2394,18 @@
     }
   },
   {
-    "date": "2026-12-07T07:59:11.221Z",
-    "viteCommit": "3f360eb229f02618f67fd8eb6d70b68393b867a2",
+    "date": "2026-12-07T11:21:26.506Z",
+    "viteCommit": "85f2a5adc5d03cc3da5f6d7e6ce44cf1ba9cad7b",
     "rolldownVersion": "1.3.4",
-    "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/47775931956",
+    "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/47808817823",
     "summary": {
       "all": {
-        "total": 1041,
-        "passed": 814,
+        "total": 1043,
+        "passed": 816,
         "files": 87,
         "filesPassing": 49,
         "statuses": {
-          "pass": 814,
+          "pass": 816,
           "fail": 0,
           "todo": 58,
           "not-run": 0,
@@ -2417,12 +2417,12 @@
         "ownServer": 21
       },
       "noSsr": {
-        "total": 929,
-        "passed": 809,
+        "total": 931,
+        "passed": 811,
         "files": 74,
         "filesPassing": 47,
         "statuses": {
-          "pass": 809,
+          "pass": 811,
           "fail": 0,
           "todo": 56,
           "not-run": 0,
