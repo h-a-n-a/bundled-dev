@@ -2812,5 +2812,47 @@
         "ownServer": 22
       }
     }
+  },
+  {
+    "date": "2026-12-17T08:20:41.416Z",
+    "viteCommit": "b4f527e05879fa5c817e4969901593998dac1161",
+    "rolldownVersion": "1.5.1",
+    "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/50008621253",
+    "summary": {
+      "all": {
+        "total": 1068,
+        "passed": 862,
+        "files": 89,
+        "filesPassing": 55,
+        "statuses": {
+          "pass": 862,
+          "fail": 0,
+          "todo": 37,
+          "not-run": 0,
+          "triage": 169,
+          "unsupported": 271
+        },
+        "buildOnly": 177,
+        "everyMode": 10,
+        "ownServer": 22
+      },
+      "noSsr": {
+        "total": 956,
+        "passed": 857,
+        "files": 76,
+        "filesPassing": 53,
+        "statuses": {
+          "pass": 857,
+          "fail": 0,
+          "todo": 35,
+          "not-run": 0,
+          "triage": 64,
+          "unsupported": 269
+        },
+        "buildOnly": 164,
+        "everyMode": 7,
+        "ownServer": 22
+      }
+    }
   }
 ]
