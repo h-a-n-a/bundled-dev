@@ -3108,42 +3108,42 @@
     }
   },
   {
-    "date": "2026-12-24T06:09:42.163Z",
-    "viteCommit": "b7d48ab6fa701064221b49f1fb1c4bd653b5af9b",
+    "date": "2026-12-24T08:40:57.171Z",
+    "viteCommit": "c8c84b27c2a0c4fbedc6f376aac24da41815b1b3",
     "rolldownVersion": "1.6.0",
-    "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/51523556314",
+    "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/51547329362",
     "summary": {
       "all": {
-        "total": 1080,
-        "passed": 913,
-        "files": 89,
-        "filesPassing": 56,
+        "total": 1099,
+        "passed": 926,
+        "files": 91,
+        "filesPassing": 55,
         "statuses": {
-          "pass": 913,
+          "pass": 926,
           "fail": 0,
           "todo": 28,
           "not-run": 0,
-          "triage": 139,
-          "unsupported": 271
+          "triage": 145,
+          "unsupported": 285
         },
-        "buildOnly": 178,
+        "buildOnly": 181,
         "everyMode": 10,
         "ownServer": 22
       },
       "noSsr": {
-        "total": 968,
-        "passed": 908,
-        "files": 76,
-        "filesPassing": 54,
+        "total": 987,
+        "passed": 921,
+        "files": 78,
+        "filesPassing": 53,
         "statuses": {
-          "pass": 908,
+          "pass": 921,
           "fail": 0,
           "todo": 26,
           "not-run": 0,
-          "triage": 34,
-          "unsupported": 269
+          "triage": 40,
+          "unsupported": 283
         },
-        "buildOnly": 165,
+        "buildOnly": 168,
         "everyMode": 7,
         "ownServer": 22
       }

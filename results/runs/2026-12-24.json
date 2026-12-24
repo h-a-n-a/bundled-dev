@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-24T06:09:42.163Z",
-  "viteCommit": "b7d48ab6fa701064221b49f1fb1c4bd653b5af9b",
+  "date": "2026-12-24T08:40:57.171Z",
+  "viteCommit": "c8c84b27c2a0c4fbedc6f376aac24da41815b1b3",
   "rolldownVersion": "1.6.0",
-  "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/51523556314",
+  "runUrl": "https://github.com/h-a-n-a/bundled-dev/actions/runs/51547329362",
   "summary": {
     "all": {
-      "total": 1080,
-      "passed": 913,
-      "files": 89,
-      "filesPassing": 56,
+      "total": 1099,
+      "passed": 926,
+      "files": 91,
+      "filesPassing": 55,
       "statuses": {
-        "pass": 913,
+        "pass": 926,
         "fail": 0,
         "todo": 28,
         "not-run": 0,
-        "triage": 139,
-        "unsupported": 271
+        "triage": 145,
+        "unsupported": 285
       },
-      "buildOnly": 178,
+      "buildOnly": 181,
       "everyMode": 10,
       "ownServer": 22
     },
     "noSsr": {
-      "total": 968,
-      "passed": 908,
-      "files": 76,
-      "filesPassing": 54,
+      "total": 987,
+      "passed": 921,
+      "files": 78,
+      "filesPassing": 53,
       "statuses": {
-        "pass": 908,
+        "pass": 921,
         "fail": 0,
         "todo": 26,
         "not-run": 0,
-        "triage": 34,
-        "unsupported": 269
+        "triage": 40,
+        "unsupported": 283
       },
-      "buildOnly": 165,
+      "buildOnly": 168,
       "everyMode": 7,
       "ownServer": 22
     }
@@ -1527,8 +1527,8 @@
       "file": "playground/css/__tests__/css.spec.ts",
       "playground": "css",
       "ssr": false,
-      "total": 59,
-      "passed": 58,
+      "total": 60,
+      "passed": 59,
       "status": "partial",
       "tests": [
         {
@@ -1585,6 +1585,10 @@
         },
         {
           "name": "css modules",
+          "status": "pass"
+        },
+        {
+          "name": "css modules with JS keyword class name",
           "status": "pass"
         },
         {
@@ -1773,8 +1777,8 @@
       "file": "playground/css/__tests__/lightningcss/lightningcss.spec.ts",
       "playground": "css",
       "ssr": false,
-      "total": 56,
-      "passed": 56,
+      "total": 57,
+      "passed": 57,
       "status": "pass",
       "tests": [
         {
@@ -1831,6 +1835,10 @@
         },
         {
           "name": "css modules",
+          "status": "pass"
+        },
+        {
+          "name": "css modules with JS keyword class name",
           "status": "pass"
         },
         {
@@ -2063,8 +2071,8 @@
       "file": "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
       "playground": "dynamic-import",
       "ssr": false,
-      "total": 35,
-      "passed": 35,
+      "total": 36,
+      "passed": 36,
       "status": "pass",
       "tests": [
         {
@@ -2129,6 +2137,10 @@
         },
         {
           "name": "should load dynamic import with vars raw",
+          "status": "pass"
+        },
+        {
+          "name": "should load dynamic import with vars and import attributes",
           "status": "pass"
         },
         {
@@ -2815,6 +2827,30 @@
           "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
         },
         {
+          "name": "matrix > denied .env imported as text (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as text (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
           "name": "matrix > denied .env with vite wasm instance query (normal)",
           "status": "unsupported",
           "tag": "unsupported",
@@ -3343,6 +3379,30 @@
           "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
         },
         {
+          "name": "matrix > denied .env imported as text (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as text (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
           "name": "matrix > denied .env with vite wasm instance query (normal)",
           "status": "unsupported",
           "tag": "unsupported",
@@ -3861,6 +3921,30 @@
           "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
         },
         {
+          "name": "matrix > denied .env imported as text (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as text (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (normal)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
+          "name": "matrix > denied .env imported as bytes (/@fs/)",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev serves only the bundle output and the public directory, never a single project file"
+        },
+        {
           "name": "matrix > denied .env with vite wasm instance query (normal)",
           "status": "unsupported",
           "tag": "unsupported",
@@ -4010,8 +4094,8 @@
       "file": "playground/glob-import/__tests__/glob-import.spec.ts",
       "playground": "glob-import",
       "ssr": false,
-      "total": 25,
-      "passed": 22,
+      "total": 27,
+      "passed": 24,
       "status": "partial",
       "tests": [
         {
@@ -4020,6 +4104,14 @@
         },
         {
           "name": "import glob raw",
+          "status": "pass"
+        },
+        {
+          "name": "imports a JSON file as text with an eager glob",
+          "status": "pass"
+        },
+        {
+          "name": "imports a JSON file as text with a lazy glob",
           "status": "pass"
         },
         {
@@ -5181,12 +5273,12 @@
       ]
     },
     {
-      "file": "playground/import-attribute/__tests__/import-attribute.spec.ts",
-      "playground": "import-attribute",
+      "file": "playground/import-attribute-false/__tests__/import-attribute-false.spec.ts",
+      "playground": "import-attribute-false",
       "ssr": false,
-      "total": 2,
+      "total": 3,
       "passed": 2,
-      "status": "pass",
+      "status": "partial",
       "tests": [
         {
           "name": "from source code",
@@ -5195,6 +5287,82 @@
         {
           "name": "from dependency",
           "status": "pass"
+        },
+        {
+          "name": "forwards the raw importer ID with import attributes disabled",
+          "status": "triage"
+        }
+      ]
+    },
+    {
+      "file": "playground/import-attribute/__tests__/import-attribute.spec.ts",
+      "playground": "import-attribute",
+      "ssr": false,
+      "total": 10,
+      "passed": 7,
+      "status": "partial",
+      "tests": [
+        {
+          "name": "imports the same file as JavaScript and as text",
+          "status": "pass"
+        },
+        {
+          "name": "imports a file as JSON",
+          "status": "pass"
+        },
+        {
+          "name": "imports a file as bytes",
+          "status": "pass"
+        },
+        {
+          "name": "imports a stylesheet as text",
+          "status": "pass"
+        },
+        {
+          "name": "loads app-local modules by their effective type",
+          "status": "pass"
+        },
+        {
+          "name": "preserves JSON values on the default export",
+          "status": "pass"
+        },
+        {
+          "name": "loads static import attributes in dynamic imports in the browser and SSR",
+          "status": "pass"
+        },
+        {
+          "name": "reloads a stylesheet imported as text after an edit",
+          "status": "triage"
+        },
+        {
+          "name": "serves static attribute variants and updates them after a file edit",
+          "status": "triage"
+        },
+        {
+          "name": "inherits the importer version only for matching self-import attributes",
+          "status": "triage"
+        }
+      ]
+    },
+    {
+      "file": "playground/import-defer/__tests__/import-defer.spec.ts",
+      "playground": "import-defer",
+      "ssr": false,
+      "total": 3,
+      "passed": 1,
+      "status": "partial",
+      "tests": [
+        {
+          "name": "renders the imported value",
+          "status": "pass"
+        },
+        {
+          "name": "evaluates a deferred import eagerly in the browser",
+          "status": "triage"
+        },
+        {
+          "name": "evaluates a deferred import eagerly in SSR",
+          "status": "triage"
         }
       ]
     },
@@ -5511,6 +5679,12 @@
       "status": "not-counted",
       "tests": [
         {
+          "name": "optimize-deps > tags the cache directory with CACHEDIR.TAG",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev has no dep optimizer for the client environment, so there is no client `.vite/deps` metadata"
+        },
+        {
           "name": "optimize-deps > default + named imports from cjs dep (react)",
           "status": "unsupported",
           "tag": "unsupported",
@@ -5662,6 +5836,12 @@
         },
         {
           "name": "optimize-deps > externalize known non-js files in optimize included dep",
+          "status": "unsupported",
+          "tag": "unsupported",
+          "reason": "bundled dev has no dep optimizer for the client environment, so there is no client `.vite/deps` metadata"
+        },
+        {
+          "name": "optimize-deps > optimizes dependency imports with type attributes",
           "status": "unsupported",
           "tag": "unsupported",
           "reason": "bundled dev has no dep optimizer for the client environment, so there is no client `.vite/deps` metadata"
